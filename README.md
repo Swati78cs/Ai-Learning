@@ -25,6 +25,13 @@ The folders and files will be organized as the learning material and projects gr
 4. Apply the learning in small projects.
 5. Document useful observations and improvements.
 
+## How to Use This Repository
+
+- Browse the topic folders to explore concepts and notes.
+- Read experiment instructions before running any code.
+- Check individual project folders for setup steps and implementation details.
+- Revisit the notes as a quick reference while learning or building.
+
 ## Progress
 
 This repository is a work in progress and will evolve as I continue learning AI.
